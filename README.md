@@ -8,10 +8,6 @@ The documented design paired an ESP8266-based WeMos D1 controller with flame sen
 
 The first layout attempted to drive four wheels from a single driver on battery power. The team documented insufficient power for the combined load. A later bench configuration used an adjustable supply and step-down regulation, with two driven wheels and two free wheels for support.
 
-![Annotated photograph of the IoT robot bench prototype showing its wheels, step-down regulator and adjustable power supply](docs/prototype-bench-photo.png)
-
-*Annotated prototype photograph supplied by the project owner. It documents the revised bench setup.*
-
 ## Individual contributions
 
 I helped define the project direction, researched implementation methods, and worked on hardware and code setup. Teammates contributed component sourcing, integration, troubleshooting, design feedback and documentation.
