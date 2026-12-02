@@ -15,3 +15,9 @@ I helped define the project direction, researched implementation methods, and wo
 ## Verification and limitations
 
 The academic report documents the prototype revisions and team feedback on power stability. Original firmware and a runnable hardware setup were unavailable for this review. There are no fresh sensor accuracy, runtime or fire-suppression results. The case study records an educational prototype and the engineering trade-offs observed during its development.
+
+## Technical walkthrough
+
+![Architecture and verification diagram](docs/architecture.png)
+
+[Read the implementation and verification notes](docs/technical-notes.md).
