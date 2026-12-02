@@ -21,3 +21,7 @@ The academic report documents the prototype revisions and team feedback on power
 ![Architecture and verification diagram](docs/architecture.png)
 
 [Read the implementation and verification notes](docs/technical-notes.md).
+
+## Available project evidence
+
+The original four-person report documents sensing, wiring and mechanical revisions. The published case study summarizes those records and uses an independently drawn diagram. A standalone coursework sketch or circuit design file could not be recovered from the searched archives. The group report requires permission from its contributors before redistribution.
