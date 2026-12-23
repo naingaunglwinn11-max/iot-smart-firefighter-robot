@@ -8,45 +8,39 @@ A classroom robotics project exploring sensor-driven assistance for firefighting
 
 ## Project overview
 
-The project investigated how a small mobile robot could sense its surroundings and respond to a simulated fire-related condition. The original report describes flame sensing, ultrasonic distance measurement, motor control, a servo mechanism, camera and GPS concepts, and a water-pump response. It also documents practical changes to the power supply and drive configuration during development.
+This repository presents the original academic project more clearly for portfolio review. The aim is to show **what the robot was designed to do, how the hardware was arranged, how the control logic worked, and how the team improved the prototype during development**.
 
-This repository is a portfolio of the original academic work, not a redesigned product or a certified firefighting device.
+This is a portfolio presentation of the documented project, **not** a rebuilt product, a newly re-tested hardware platform, or a certified firefighting device.
 
 ## System architecture
 
-[![Logical system architecture — documented academic design](assets/portfolio/logical-architecture.png)](assets/portfolio/logical-architecture.svg)
+![System architecture — documented robot design](assets/portfolio/system-architecture-v2.png)
 
-Sensor inputs feed the D1 controller; the documented local control logic drives the L298N motor driver and water-pump response. The diagram distinguishes the revised drive and power arrangement from additional monitoring and connectivity discussed in the report. It is a functional abstraction, not an as-built electrical schematic.
+The robot can be understood in six layers: physical environment, sensing, embedded control, actuation and response, monitoring concepts, and the revised power arrangement. This is easier to interpret than a raw wiring page alone, while still staying faithful to the original report.
+
+## Hardware and control design
+
+![Hardware and control design](assets/portfolio/hardware-control-design-v2.png)
+
+The left side explains the **physical build**: sensors, controller, motor driver, actuators, power and monitoring-related modules. The right side explains the **control sequence** used by the controller: sense, decide, move, respond and optionally report status.
 
 ## How it works
 
-[![Documented sensor and response control flow](assets/portfolio/control-flow.png)](assets/portfolio/control-flow.svg)
+![How it works — visual storyboard](assets/portfolio/how-it-works-v2.png)
 
-The report's code explanation describes obstacle handling before a flame-related response. This diagram summarizes the reported decision logic, not a newly executed firmware test. The reported 5 cm threshold is a code-description detail, not a validated operational safety threshold.
+Instead of relying on long paragraphs, the robot behaviour is shown as a quick storyboard: start, detect, avoid, detect flame, align, activate response, monitor and complete.
 
-## Hardware and original wiring
+## Hardware evidence and original wiring
 
 ![Front view of the original team prototype](assets/portfolio/prototype-front.jpg)
 
-
 ![Original wiring plan — source: group report, printed page 31](assets/portfolio/original-wiring-plan.jpg)
 
-*Original planning diagram. It is not a verified as-built schematic for the revised robot.*
-
-| Area | Documented design |
-|---|---|
-| Embedded controller | D1 controller board; Arduino IDE development approach |
-| Sensing | Flame sensors and ultrasonic distance sensing |
-| Motion | Wheeled chassis and L298N motor driver |
-| Response | Water-pump mechanism and servo control |
-| Monitoring concepts | Camera, GPS and IoT connectivity discussed in the report |
-| Power | Original battery-based arrangement, subsequently revised to an adjustable supply with a step-down module |
-
-The report includes control-code explanations and discusses camera, GPS and cloud monitoring. Complete end-to-end operation of these integrations has not been independently reverified for this presentation. Original firmware and a runnable hardware setup were unavailable for the portfolio review; no new sensor accuracy, runtime or fire-suppression results are claimed.
+*Original planning diagram. It is kept as source evidence and not presented as a fully reverified as-built schematic for the revised robot.*
 
 ## Engineering iteration — from original design to revised prototype
 
-The group report records a transition from the original battery-powered arrangement with four driven wheels to a revised arrangement with two driven wheels and two free wheels. The reported revision also used an adjustable power adapter and a step-down module to address power regulation and component-integration concerns.
+The strongest engineering story in this project is the move from the original arrangement to the revised prototype. The report records a transition from battery-powered four-wheel drive to a revised configuration using an adjustable supply, step-down regulation and two driven wheels with two free wheels.
 
 | Design aspect | Original configuration | Revised configuration |
 |---|---|---|
@@ -65,19 +59,17 @@ The group report records a transition from the original battery-powered arrangem
 
 [Additional prototype overview photograph](assets/portfolio/prototype-overview.jpg)
 
-These are the team's original images, not newly generated hardware renders. No new test or performance claims are made from the photographs.
-
 ## My contribution
 
-The team-role table in the original group report credits me with the project direction, hardware and code setup, and researching methods for the project. This was collaborative work by four group members, not a solo build.
+The team-role table in the original group report credits me with project direction, hardware and code setup, and researching methods for the project. This was collaborative work by four group members, not a solo build.
 
-My separate individual IoT coursework investigated smart-city applications, including transport, weather monitoring and waste management. That study provides wider academic context and is not represented as a feature of this robot.
+My separate individual IoT coursework investigated broader smart-city applications such as transport, weather monitoring and waste management. That research provides academic context but is not represented here as a feature of the finished robot.
 
 ## Recognition and academic scope
 
 - GUSTO College · Pearson BTEC HND in Computing · Internet of Things.
 - Original four-person group prototype and documented design iterations.
-- Original source material and project implementation are not modified by this portfolio presentation. The full group report is not redistributed.
+- Original source material and project implementation are not modified by this portfolio presentation.
 - No new hardware testing, firmware validation or operational firefighting certification is claimed.
 
 The team received a People’s Choice Award, as reported by the project owner; the supplied reports do not independently verify the award.
