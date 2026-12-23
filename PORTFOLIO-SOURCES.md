@@ -24,3 +24,10 @@ The original full PDFs, private feedback screenshots and personal academic ident
 ## Visual QA correction
 
 The three `*-v2.png` diagrams and matching editable SVGs are explanatory presentation assets. System architecture summarizes printed pp. 25–32 and 35–37. Hardware and control design embeds the original overview photo (printed p. 30) with role labels from pp. 25–32 and the final revision from p. 36. How it works follows the code screenshot and explanation on printed p. 27, including the obstacle branch not explicitly setting the pump state. Earlier architecture images are retained as historical presentation assets. No original implementation or electrical diagram was changed.
+
+## Award evidence (owner-supplied photographs)
+
+- `assets/portfolio/award-trophy.jpg`: supplied trophy image. Inscription: GUSTO College, WINNER of IOT Project Show, HND - 55.
+- `assets/portfolio/award-participation-certificate.jpg`: supplied Certificate of Participation for 101 PEOPLE CHOICE AWARDS, held on 16 January 2025, issued by GUSTO College. The certificate confirms participation, not winning. It includes the recipient name and rector signature.
+
+The owner identifies the trophy as belonging to this team project. The images were converted from the supplied WebP files to JPEG without cropping, retouching, reconstructing text, or changing the design. No independent issuer verification is claimed. Public sharing requires the owner's confirmation that the images may be published.

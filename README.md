@@ -4,6 +4,8 @@
 
 A classroom robotics project exploring sensor-driven assistance for firefighting in a smart-city context. Developed as a four-person HND Computing group assignment at GUSTO College, the project combines a mobile chassis, sensors, embedded control and a water-pump mechanism.
 
+**Recognition:** Winner of IoT Project Show (HND-55), GUSTO College — [award evidence](#awards--recognition).
+
 ![Smart Firefighter Robot — original team prototype photograph](assets/portfolio/hero.jpg)
 
 ## Project overview
@@ -76,6 +78,14 @@ My separate individual IoT coursework investigated smart-city applications, incl
 - Original source material and project implementation are not modified by this portfolio presentation. The full group report is not redistributed.
 - No new hardware testing, firmware validation or operational firefighting certification is claimed.
 
-The team received a People’s Choice Award, as reported by the project owner; the supplied reports do not independently verify the award.
+### Awards & recognition
+
+**Winner — IoT Project Show, HND-55 | GUSTO College**
+
+Our four-person team received recognition at the 101 People Choice Awards event, held on 16 January 2025, as reported by the project owner. The supplied trophy reads “WINNER of IOT Project Show HND - 55”; the individual Certificate of Participation confirms participation in the event. Together they document the event and the award evidence supplied by the owner. The certificate is not a winner's certificate.
+
+[<img src="assets/portfolio/award-trophy.jpg" alt="GUSTO College IoT Project Show winner trophy" width="360">](assets/portfolio/award-trophy.jpg)
+
+[View the Certificate of Participation (16 January 2025)](assets/portfolio/award-participation-certificate.jpg)
 
 [Existing architecture diagram](docs/architecture.png) · [Technical notes](docs/technical-notes.md) · [Media provenance and source references](PORTFOLIO-SOURCES.md)
