@@ -12,7 +12,22 @@ The project investigated how a small mobile robot could sense its surroundings a
 
 This repository is a portfolio of the original academic work, not a redesigned product or a certified firefighting device.
 
-## Hardware and control design
+## System architecture
+
+[![Logical system architecture — documented academic design](assets/portfolio/logical-architecture.png)](assets/portfolio/logical-architecture.svg)
+
+Sensor inputs feed the D1 controller; the documented local control logic drives the L298N motor driver and water-pump response. The diagram distinguishes the revised drive and power arrangement from additional monitoring and connectivity discussed in the report. It is a functional abstraction, not an as-built electrical schematic.
+
+## How it works
+
+[![Documented sensor and response control flow](assets/portfolio/control-flow.png)](assets/portfolio/control-flow.svg)
+
+The report's code explanation describes obstacle handling before a flame-related response. This diagram summarizes the reported decision logic, not a newly executed firmware test. The reported 5 cm threshold is a code-description detail, not a validated operational safety threshold.
+
+## Hardware and original wiring
+
+![Front view of the original team prototype](assets/portfolio/prototype-front.jpg)
+
 
 ![Original wiring plan — source: group report, printed page 31](assets/portfolio/original-wiring-plan.jpg)
 
@@ -29,13 +44,26 @@ This repository is a portfolio of the original academic work, not a redesigned p
 
 The report includes control-code explanations and discusses camera, GPS and cloud monitoring. Complete end-to-end operation of these integrations has not been independently reverified for this presentation. Original firmware and a runnable hardware setup were unavailable for the portfolio review; no new sensor accuracy, runtime or fire-suppression results are claimed.
 
-## Design iteration
+## Engineering iteration — from original design to revised prototype
 
 The group report records a transition from the original battery-powered arrangement with four driven wheels to a revised arrangement with two driven wheels and two free wheels. The reported revision also used an adjustable power adapter and a step-down module to address power regulation and component-integration concerns.
 
+| Design aspect | Original configuration | Revised configuration |
+|---|---|---|
+| Power supply | Battery-based arrangement | Adjustable power adapter |
+| Power regulation | Reported integration difficulties | Step-down module added |
+| Drive arrangement | Four driven wheels | Two driven wheels and two free wheels |
+| Motor driver | L298N | L298N |
+
+**Original configuration**
+
+![Original configuration with team annotations](assets/portfolio/initial-configuration.jpg)
+
+**Revised configuration**
+
 ![Final documented configuration with original team annotations](assets/portfolio/final-configuration.jpg)
 
-[Original configuration (annotated)](assets/portfolio/initial-configuration.jpg) · [Prototype overview photograph](assets/portfolio/prototype-overview.jpg) · [Front-view photograph](assets/portfolio/prototype-front.jpg)
+[Additional prototype overview photograph](assets/portfolio/prototype-overview.jpg)
 
 These are the team's original images, not newly generated hardware renders. No new test or performance claims are made from the photographs.
 
@@ -45,7 +73,7 @@ The team-role table in the original group report credits me with the project dir
 
 My separate individual IoT coursework investigated smart-city applications, including transport, weather monitoring and waste management. That study provides wider academic context and is not represented as a feature of this robot.
 
-## Academic scope and evidence
+## Recognition and academic scope
 
 - GUSTO College · Pearson BTEC HND in Computing · Internet of Things.
 - Original four-person group prototype and documented design iterations.

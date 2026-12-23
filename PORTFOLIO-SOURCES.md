@@ -16,3 +16,7 @@ The group-role table is on PDF page 3 (printed page 2). The control-code discuss
 The separate **IoT assignmant report By NAING AUNG LWIN(HND-55).pdf** describes the broader individual smart-city research, including transport, weather monitoring and waste management. Its general examples and conceptual designs are not evidence of additional working features in the group robot.
 
 The original full PDFs, private feedback screenshots and personal academic identifiers are not part of this proposed public media set. The originals remain with the owner. The selected group-authored visual excerpts are published only after the owner confirms the necessary permission. The full reports are not redistributed. Original coursework and repository materials must be preserved.
+
+## Interpretive architecture diagrams
+
+`assets/portfolio/logical-architecture.png` and `.svg` summarize the documented functional design (Group 4 report, printed pp. 6–8, 25–32, 35–37). `assets/portfolio/control-flow.png` and `.svg` summarize the reported control-code explanation (printed pp. 25–29). These new presentation diagrams are not original wiring plans, firmware, or independently validated operational results. The reported distance threshold is not a safety certification.
