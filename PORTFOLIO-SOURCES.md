@@ -1,0 +1,18 @@
+# Portfolio media provenance
+
+The visuals were taken from the original **IOT GP-4 Documentation HND 55 .pdf**, supplied in the project archive. Only image extraction, cropping, resizing and presentation headings were applied. The actual robot, wiring and original annotations were not reconstructed or altered.
+
+| Asset | PDF page | Printed report page | Source |
+|---|---:|---:|---|
+| `assets/portfolio/hero.jpg` | 31 | 30 | Overview photograph, cropped vertically with a new presentation heading |
+| `assets/portfolio/prototype-overview.jpg` | 31 | 30 | Overview photograph |
+| `assets/portfolio/prototype-front.jpg` | 31 | 30 | Front-view photograph, extracted in its original page orientation |
+| `assets/portfolio/original-wiring-plan.jpg` | 32 | 31 | Original wiring plan |
+| `assets/portfolio/initial-configuration.jpg` | 36 | 35 | Original configuration photograph and annotations |
+| `assets/portfolio/final-configuration.jpg` | 37 | 36 | Revised configuration photograph and annotations |
+
+The group-role table is on PDF page 3 (printed page 2). The control-code discussion is on PDF pages 26–30 (printed pages 25–29). The original-versus-final comparison is on PDF pages 36–37 (printed pages 35–36). The discussion of challenges is on PDF page 38 (printed page 37).
+
+The separate **IoT assignmant report By NAING AUNG LWIN(HND-55).pdf** describes the broader individual smart-city research, including transport, weather monitoring and waste management. Its general examples and conceptual designs are not evidence of additional working features in the group robot.
+
+The original full PDFs, private feedback screenshots and personal academic identifiers are not part of this proposed public media set. The originals remain with the owner. The selected group-authored visual excerpts are published only after the owner confirms the necessary permission. The full reports are not redistributed. Original coursework and repository materials must be preserved.
