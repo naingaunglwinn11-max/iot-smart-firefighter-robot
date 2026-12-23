@@ -20,3 +20,7 @@ The original full PDFs, private feedback screenshots and personal academic ident
 ## Interpretive architecture diagrams
 
 `assets/portfolio/logical-architecture.png` and `.svg` summarize the documented functional design (Group 4 report, printed pp. 6–8, 25–32, 35–37). `assets/portfolio/control-flow.png` and `.svg` summarize the reported control-code explanation (printed pp. 25–29). These new presentation diagrams are not original wiring plans, firmware, or independently validated operational results. The reported distance threshold is not a safety certification.
+
+## Visual QA correction
+
+The three `*-v2.png` diagrams and matching editable SVGs are explanatory presentation assets. System architecture summarizes printed pp. 25–32 and 35–37. Hardware and control design embeds the original overview photo (printed p. 30) with role labels from pp. 25–32 and the final revision from p. 36. How it works follows the code screenshot and explanation on printed p. 27, including the obstacle branch not explicitly setting the pump state. Earlier architecture images are retained as historical presentation assets. No original implementation or electrical diagram was changed.
